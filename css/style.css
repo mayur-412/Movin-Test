@@ -492,11 +492,6 @@ header.container .table .table-cell .btn a:first-child:hover {
 .banner-section .video-sec video {
   width: 100%;
 }
-@media only screen and (max-width: 1297px) {
-  .banner-section .video-sec video {
-    width: auto;
-  }
-}
 .banner-section .d-flex {
   display: flex;
   justify-content: space-between;
@@ -535,8 +530,8 @@ header.container .table .table-cell .btn a:first-child:hover {
 }
 @media only screen and (max-width: 1024px) {
   .banner-section .d-flex .left-banner h1 {
-    font-size: 48px;
-    line-height: 52px;
+    font-size: 40px;
+    line-height: 55px;
   }
 }
 .banner-section .d-flex .left-banner h1 b {
